@@ -25,6 +25,7 @@ mapa = {
     3: "positive",
     4: "positive"
 }
+
 df["sentimiento"] = df["label"].map(mapa)
 print(df["sentimiento"].value_counts())
 
