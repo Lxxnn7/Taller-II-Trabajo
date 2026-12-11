@@ -1,0 +1,6 @@
+data/
+graficos/
+.git/
+.venv/
+__pycache__/
+reviews_raw.json
