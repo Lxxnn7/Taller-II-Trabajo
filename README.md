@@ -1,6 +1,6 @@
 # MODELO DE ANÁLISIS DE SENTIMIENTO
 
-## Integrantes: Milagros Morán, Brisa Medina, Jesús Giménez, Ximena Castillo, Lola Bergara, Leandro Levi
+## Integrantes: Milagros Morán, Brisa Medina, Jesús Giménez, Ximena Castillo, Leandro Levi
 
 Modelo de clasificación de sentimiento (negativo, neutral o positivo) sobre reseñas de productos de Amazon. Se comparan cinco formas de representar el texto: Bag of Words, TF-IDF unigrama, TF-IDF bigrama, embeddings pre-entrenados (FastText) y un pipeline pre-entrenado de Hugging Face (BERT).
 
